@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Flores amarillas para Ella</title>
+    <style>
+        body {
+            background-color: #fdf6e3;
+            background-image: url('ba2766f753.png');
+            background-size: cover;
+            background-position: center;
+            font-family: 'Segoe UI', sans-serif;
+            color: #5c3d00;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        .button-container {
+            margin: 20px 0;
+        }
+        button {
+            background-color: #f5deb3;
+            border: none;
+            padding: 10px 20px;
+            margin: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #ffe4b5;
+        }
+        #tulipanes {
+            margin-top: 30px;
+            font-size: 2em;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <h1>Corazoncito, ¿cuántas amarillas querés hoy? </h1>
+    <div class="button-container">
+        <button onclick="mostrarTulipanes(5)">5</button>
+        <button onclick="mostrarTulipanes(10)">10</button>
+        <button onclick="mostrarTulipanes(20)">20</button>
+        <button onclick="mostrarTulipanes(100)">100</button>
+        <button onclick="mostrarTulipanes(200)">200</button>
+    </div>
+    <div id="tulipanes"></div>
+
+    <script>
+        function mostrarTulipanes(cantidad) {
+            const tulipanesDiv = document.getElementById('tulipanes');
+            let tulipanes = '';
+            for (let i = 0; i < cantidad; i++) {
+                tulipanes += '🌼 ';
+            }
+            tulipanesDiv.innerHTML = tulipanes;
+        }
+    </script>
+</body>
+</html>
